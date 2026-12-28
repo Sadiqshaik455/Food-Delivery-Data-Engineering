@@ -1,0 +1,6 @@
+deliver_zone_id,name,delivery_fee,min_order_amount,estimated_minutes,is_active
+1,Dhanmondi / Mohammadpur Area,50,200,30,TRUE
+2,Gulshan / Banani Area,60,250,35,TRUE
+3,Mirpur / Shyamoli Area,80,200,45,TRUE
+4,Uttara / Airport Area,100,300,50,TRUE
+5,Motijheel / Old Dhaka Area,70,200,40,TRUE
