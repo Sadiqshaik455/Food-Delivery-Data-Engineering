@@ -1,0 +1,51 @@
+auth_token_id,tokenable_type,tokenable_id,token_hash,device_info,ip_address,last_used_at,expires_at,created_at
+1,customer,1,auth_token_cust_1,Android App,103.20.10.125,08-05-2026 11:47,07-06-2026 11:47,08-05-2026 11:47
+2,customer,2,auth_token_cust_2,Safari on iOS,103.20.10.113,19-04-2026 22:49,19-05-2026 22:49,19-04-2026 22:49
+3,customer,3,auth_token_cust_3,Android App,103.20.10.208,26-05-2026 05:28,25-06-2026 05:28,26-05-2026 05:28
+4,customer,4,auth_token_cust_4,Chrome on Windows,103.20.10.130,04-02-2026 22:00,06-03-2026 22:00,04-02-2026 22:00
+5,customer,5,auth_token_cust_5,Safari on iOS,103.20.10.39,24-03-2026 18:31,23-04-2026 18:31,24-03-2026 18:31
+6,customer,6,auth_token_cust_6,Chrome on Windows,103.20.10.130,15-04-2026 12:31,15-05-2026 12:31,15-04-2026 12:31
+7,customer,7,auth_token_cust_7,Safari on iOS,103.20.10.67,31-01-2026 05:44,02-03-2026 05:44,31-01-2026 05:44
+8,customer,8,auth_token_cust_8,Chrome on Windows,103.20.10.150,16-04-2026 19:24,16-05-2026 19:24,16-04-2026 19:24
+9,customer,9,auth_token_cust_9,Chrome on Windows,103.20.10.95,22-02-2026 18:32,24-03-2026 18:32,22-02-2026 18:32
+10,customer,10,auth_token_cust_10,Safari on iOS,103.20.10.61,24-02-2026 02:42,26-03-2026 02:42,24-02-2026 02:42
+11,customer,11,auth_token_cust_11,Safari on iOS,103.20.10.2,11-04-2026 03:55,11-05-2026 03:55,11-04-2026 03:55
+12,customer,12,auth_token_cust_12,Chrome on Windows,103.20.10.172,07-02-2026 23:30,09-03-2026 23:30,07-02-2026 23:30
+13,customer,13,auth_token_cust_13,Android App,103.20.10.171,16-05-2026 09:44,15-06-2026 09:44,16-05-2026 09:44
+14,customer,14,auth_token_cust_14,Android App,103.20.10.233,28-04-2026 17:10,28-05-2026 17:10,28-04-2026 17:10
+15,customer,15,auth_token_cust_15,Safari on iOS,103.20.10.84,20-02-2026 19:04,22-03-2026 19:04,20-02-2026 19:04
+16,customer,16,auth_token_cust_16,Safari on iOS,103.20.10.177,16-03-2026 16:56,15-04-2026 16:56,16-03-2026 16:56
+17,customer,17,auth_token_cust_17,Chrome on Windows,103.20.10.25,20-04-2026 14:31,20-05-2026 14:31,20-04-2026 14:31
+18,customer,18,auth_token_cust_18,Android App,103.20.10.25,23-04-2026 21:52,23-05-2026 21:52,23-04-2026 21:52
+19,customer,19,auth_token_cust_19,Android App,103.20.10.28,01-04-2026 23:51,01-05-2026 23:51,01-04-2026 23:51
+20,customer,20,auth_token_cust_20,Chrome on Windows,103.20.10.90,28-04-2026 18:52,28-05-2026 18:52,28-04-2026 18:52
+21,customer,21,auth_token_cust_21,Chrome on Windows,103.20.10.122,22-05-2026 16:17,21-06-2026 16:17,22-05-2026 16:17
+22,customer,22,auth_token_cust_22,Safari on iOS,103.20.10.2,10-05-2026 02:50,09-06-2026 02:50,10-05-2026 02:50
+23,customer,23,auth_token_cust_23,Safari on iOS,103.20.10.19,12-02-2026 15:20,14-03-2026 15:20,12-02-2026 15:20
+24,customer,24,auth_token_cust_24,Chrome on Windows,103.20.10.4,27-05-2026 02:27,26-06-2026 02:27,27-05-2026 02:27
+25,customer,25,auth_token_cust_25,Chrome on Windows,103.20.10.147,23-01-2026 01:43,22-02-2026 01:43,23-01-2026 01:43
+26,customer,26,auth_token_cust_26,Android App,103.20.10.27,27-04-2026 01:32,27-05-2026 01:32,27-04-2026 01:32
+27,customer,27,auth_token_cust_27,Chrome on Windows,103.20.10.80,07-04-2026 20:33,07-05-2026 20:33,07-04-2026 20:33
+28,customer,28,auth_token_cust_28,Safari on iOS,103.20.10.150,22-04-2026 11:35,22-05-2026 11:35,22-04-2026 11:35
+29,customer,29,auth_token_cust_29,Android App,103.20.10.199,22-04-2026 19:54,22-05-2026 19:54,22-04-2026 19:54
+30,customer,30,auth_token_cust_30,Safari on iOS,103.20.10.220,11-03-2026 03:45,10-04-2026 03:45,11-03-2026 03:45
+31,user,1,auth_token_user_31,Chrome on Windows,103.20.11.141,16-03-2026 21:58,15-04-2026 21:58,16-03-2026 21:58
+32,user,2,auth_token_user_32,Chrome on Windows,103.20.11.45,31-01-2026 01:00,02-03-2026 01:00,31-01-2026 01:00
+33,user,3,auth_token_user_33,Chrome on Windows,103.20.11.186,01-05-2026 23:31,31-05-2026 23:31,01-05-2026 23:31
+34,user,4,auth_token_user_34,Chrome on Windows,103.20.11.13,10-02-2026 02:50,12-03-2026 02:50,10-02-2026 02:50
+35,user,5,auth_token_user_35,Chrome on Windows,103.20.11.230,27-03-2026 16:47,26-04-2026 16:47,27-03-2026 16:47
+36,user,6,auth_token_user_36,Chrome on Windows,103.20.11.212,07-02-2026 21:55,09-03-2026 21:55,07-02-2026 21:55
+37,user,7,auth_token_user_37,Chrome on Windows,103.20.11.36,11-04-2026 03:16,11-05-2026 03:16,11-04-2026 03:16
+38,user,8,auth_token_user_38,Chrome on Windows,103.20.11.251,20-05-2026 14:11,19-06-2026 14:11,20-05-2026 14:11
+39,user,9,auth_token_user_39,Chrome on Windows,103.20.11.227,13-03-2026 07:44,12-04-2026 07:44,13-03-2026 07:44
+40,user,10,auth_token_user_40,Chrome on Windows,103.20.11.155,27-01-2026 05:38,26-02-2026 05:38,27-01-2026 05:38
+41,user,11,auth_token_user_41,Chrome on Windows,103.20.11.238,30-01-2026 00:35,01-03-2026 00:35,30-01-2026 00:35
+42,user,12,auth_token_user_42,Chrome on Windows,103.20.11.186,25-01-2026 19:20,24-02-2026 19:20,25-01-2026 19:20
+43,user,13,auth_token_user_43,Chrome on Windows,103.20.11.65,29-04-2026 18:01,29-05-2026 18:01,29-04-2026 18:01
+44,user,14,auth_token_user_44,Chrome on Windows,103.20.11.61,18-04-2026 08:07,18-05-2026 08:07,18-04-2026 08:07
+45,user,15,auth_token_user_45,Chrome on Windows,103.20.11.97,26-01-2026 08:14,25-02-2026 08:14,26-01-2026 08:14
+46,user,16,auth_token_user_46,Chrome on Windows,103.20.11.92,21-01-2026 17:31,20-02-2026 17:31,21-01-2026 17:31
+47,user,17,auth_token_user_47,Chrome on Windows,103.20.11.158,22-02-2026 06:13,24-03-2026 06:13,22-02-2026 06:13
+48,user,18,auth_token_user_48,Chrome on Windows,103.20.11.22,03-02-2026 02:37,05-03-2026 02:37,03-02-2026 02:37
+49,user,19,auth_token_user_49,Chrome on Windows,103.20.11.55,23-05-2026 16:24,22-06-2026 16:24,23-05-2026 16:24
+50,user,20,auth_token_user_50,Chrome on Windows,103.20.11.46,03-02-2026 09:02,05-03-2026 09:02,03-02-2026 09:02
