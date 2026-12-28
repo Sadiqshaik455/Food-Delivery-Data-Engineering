@@ -1,0 +1,7 @@
+coupon_id,code,title,description,discount_type,discount_value,min_order_amount,max_discount,usage_limit,per_customer_limit,used_count,start_date,end_date,is_active,created_at
+1,WELCOME10,New User Offer,10% off on your first order,percent,10,150,50,,1,35,01-01-2026,31-12-2026,TRUE,15-12-2025 10:00
+2,JUICE20,Juice Lover Deal,20% discount on orders above 300 BDT,percent,20,300,100,500,2,45,01-02-2026,31-08-2026,TRUE,20-01-2026 10:00
+3,EID50,Eid Special Flat Off,Flat 50 BDT discount on any order,fixed,50,250,,200,1,50,20-03-2026,28-03-2026,FALSE,15-03-2026 10:00
+4,SMOOTHIE15,Smoothie Day,15% off on all smoothies,percent,15,200,70,300,2,20,01-05-2026,31-07-2026,TRUE,25-04-2026 10:00
+5,FREEDEL,Free Delivery Offer,Flat 50 BDT off to cover delivery fee,fixed,50,350,,400,3,30,01-04-2026,30-09-2026,TRUE,25-03-2026 10:00
+6,VIP100,Loyal Customer Bonus,Flat 100 BDT discount on large orders,fixed,100,600,,100,1,10,01-01-2026,31-12-2026,TRUE,20-12-2025 10:00
