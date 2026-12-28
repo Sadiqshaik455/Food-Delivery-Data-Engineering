@@ -1,0 +1,10 @@
+holiday_id,branch_id,holiday_date,reason,is_closed
+1,1,21-02-2026,International Mother Language Day,TRUE
+2,2,21-02-2026,International Mother Language Day,TRUE
+3,3,21-02-2026,International Mother Language Day,TRUE
+4,1,26-03-2026,Independence Day,TRUE
+5,2,26-03-2026,Independence Day,TRUE
+6,3,26-03-2026,Independence Day,TRUE
+7,1,14-04-2026,Pahela Baishakh,TRUE
+8,2,14-04-2026,Pahela Baishakh,TRUE
+9,3,14-04-2026,Pahela Baishakh,TRUE
