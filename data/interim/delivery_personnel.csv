@@ -1,0 +1,7 @@
+delivery_person_id,user_id,vehicle_type,vehicle_number,license_number,availability,current_latitude,current_longitude
+1,15,Motorcycle,DHAKA-METRO-HA-11-2233,DL-8823901,available,23.7465,90.3745
+2,16,Bicycle,N/A,N/A,busy,23.745,90.373
+3,17,Motorcycle,DHAKA-METRO-LA-12-4455,DL-8823902,available,23.781,90.417
+4,18,Motorcycle,DHAKA-METRO-HA-13-6677,DL-8823903,busy,23.78,90.415
+5,19,Bicycle,N/A,N/A,available,23.794,90.405
+6,20,Motorcycle,DHAKA-METRO-LA-14-8899,DL-8823904,offline,23.793,90.403
