@@ -1,0 +1,4 @@
+branch_id,name,address,phone,latitude,longitude,is_active,created_at,updated_at
+1,Dhanmondi Branch,"House 42, Road 27, Dhanmondi, Dhaka",8.80171E+12,23.7461,90.3742,TRUE,01-12-2025 10:00,01-01-2026 10:00
+2,Gulshan Branch,"Plot 15, Gulshan Avenue, Gulshan-1, Dhaka",8.80171E+12,23.7805,90.4168,TRUE,05-12-2025 10:00,01-01-2026 10:00
+3,Banani Branch,"Road 11, Block E, Banani, Dhaka",8.80171E+12,23.7936,90.4043,TRUE,10-12-2025 10:00,01-01-2026 10:00
